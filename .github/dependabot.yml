@@ -61,8 +61,10 @@ updates:
   # The agent CLIs: each is pinned exactly, and its lockfile carries the alerts of its dependencies.
   - package-ecosystem: "npm"
     directories:
+      - "/src/agent_env/agents/agents/codex"
       - "/src/agent_env/agents/agents/gemini"
       - "/src/agent_env/agents/agents/letta-code"
+      - "/src/agent_env/agents/agents/opencode"
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5

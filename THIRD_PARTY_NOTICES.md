@@ -1526,14 +1526,14 @@ tooling* run during the build and are not included in the built UI.
 - Source: <https://github.com/lovell/colour>
 - [License text 49](#license-text-49)
 
-### @img/sharp-wasm32 0.35.4
+### @img/sharp-wasm32 0.35.6
 
 - License: Apache-2.0 AND LGPL-3.0-or-later AND MIT
 - Author: Lovell Fuller
 - Source: <https://github.com/lovell/sharp>
 - License text: not shipped with the package; see its source
 
-### @next/env 15.5.25
+### @next/env 15.5.29
 
 - License: MIT
 - Author: Next.js Team <support@vercel.com>
@@ -2287,7 +2287,7 @@ tooling* run during the build and are not included in the built UI.
 - Source: <https://github.com/ai/nanoid>
 - [License text 5](#license-text-5)
 
-### next 15.5.25
+### next 15.5.29
 
 - License: MIT
 - Copyright: Copyright (c) 2025 Vercel, Inc.
@@ -2391,7 +2391,7 @@ tooling* run during the build and are not included in the built UI.
 - Source: <https://github.com/facebook/react>
 - [License text 4](#license-text-4)
 
-### semver 7.8.5
+### semver 7.8.6
 
 - License: ISC
 - Copyright: Copyright (c) Isaac Z. Schlueter and Contributors
@@ -2405,14 +2405,14 @@ tooling* run during the build and are not included in the built UI.
 - Source: <https://github.com/YuzuJS/setImmediate>
 - [License text 25](#license-text-25)
 
-### sharp 0.35.4
+### sharp 0.35.6
 
 - License: Apache-2.0
 - Author: Lovell Fuller <npm@lovell.info>
 - Source: <https://github.com/lovell/sharp>
 - [License text 65](#license-text-65)
 
-### source-map-js 1.2.1
+### source-map-js 1.3.0
 
 - License: BSD-3-Clause
 - Copyright: Copyright (c) 2009-2011, Mozilla Foundation and contributors
@@ -2516,39 +2516,39 @@ Platform-specific native binaries that npm installs for the machine running the 
 
 | Package | Version | License |
 | --- | --- | --- |
-| @img/sharp-darwin-arm64 | 0.35.4 | Apache-2.0 |
-| @img/sharp-darwin-x64 | 0.35.4 | Apache-2.0 |
-| @img/sharp-freebsd-wasm32 | 0.35.4 | Apache-2.0 |
-| @img/sharp-libvips-darwin-arm64 | 1.3.3 | LGPL-3.0-or-later |
-| @img/sharp-libvips-darwin-x64 | 1.3.3 | LGPL-3.0-or-later |
-| @img/sharp-libvips-linux-arm | 1.3.3 | LGPL-3.0-or-later |
-| @img/sharp-libvips-linux-arm64 | 1.3.3 | LGPL-3.0-or-later |
-| @img/sharp-libvips-linux-ppc64 | 1.3.3 | LGPL-3.0-or-later |
-| @img/sharp-libvips-linux-riscv64 | 1.3.3 | LGPL-3.0-or-later |
-| @img/sharp-libvips-linux-s390x | 1.3.3 | LGPL-3.0-or-later |
-| @img/sharp-libvips-linux-x64 | 1.3.3 | LGPL-3.0-or-later |
-| @img/sharp-libvips-linuxmusl-arm64 | 1.3.3 | LGPL-3.0-or-later |
-| @img/sharp-libvips-linuxmusl-x64 | 1.3.3 | LGPL-3.0-or-later |
-| @img/sharp-linux-arm | 0.35.4 | Apache-2.0 |
-| @img/sharp-linux-arm64 | 0.35.4 | Apache-2.0 |
-| @img/sharp-linux-ppc64 | 0.35.4 | Apache-2.0 |
-| @img/sharp-linux-riscv64 | 0.35.4 | Apache-2.0 |
-| @img/sharp-linux-s390x | 0.35.4 | Apache-2.0 |
-| @img/sharp-linux-x64 | 0.35.4 | Apache-2.0 |
-| @img/sharp-linuxmusl-arm64 | 0.35.4 | Apache-2.0 |
-| @img/sharp-linuxmusl-x64 | 0.35.4 | Apache-2.0 |
-| @img/sharp-webcontainers-wasm32 | 0.35.4 | Apache-2.0 |
-| @img/sharp-win32-arm64 | 0.35.4 | Apache-2.0 AND LGPL-3.0-or-later |
-| @img/sharp-win32-ia32 | 0.35.4 | Apache-2.0 AND LGPL-3.0-or-later |
-| @img/sharp-win32-x64 | 0.35.4 | Apache-2.0 AND LGPL-3.0-or-later |
-| @next/swc-darwin-arm64 | 15.5.25 | MIT |
-| @next/swc-darwin-x64 | 15.5.25 | MIT |
-| @next/swc-linux-arm64-gnu | 15.5.25 | MIT |
-| @next/swc-linux-arm64-musl | 15.5.25 | MIT |
-| @next/swc-linux-x64-gnu | 15.5.25 | MIT |
-| @next/swc-linux-x64-musl | 15.5.25 | MIT |
-| @next/swc-win32-arm64-msvc | 15.5.25 | MIT |
-| @next/swc-win32-x64-msvc | 15.5.25 | MIT |
+| @img/sharp-darwin-arm64 | 0.35.6 | Apache-2.0 |
+| @img/sharp-darwin-x64 | 0.35.6 | Apache-2.0 |
+| @img/sharp-freebsd-wasm32 | 0.35.6 | Apache-2.0 |
+| @img/sharp-libvips-darwin-arm64 | 1.3.5 | LGPL-3.0-or-later |
+| @img/sharp-libvips-darwin-x64 | 1.3.5 | LGPL-3.0-or-later |
+| @img/sharp-libvips-linux-arm | 1.3.5 | LGPL-3.0-or-later |
+| @img/sharp-libvips-linux-arm64 | 1.3.5 | LGPL-3.0-or-later |
+| @img/sharp-libvips-linux-ppc64 | 1.3.5 | LGPL-3.0-or-later |
+| @img/sharp-libvips-linux-riscv64 | 1.3.5 | LGPL-3.0-or-later |
+| @img/sharp-libvips-linux-s390x | 1.3.5 | LGPL-3.0-or-later |
+| @img/sharp-libvips-linux-x64 | 1.3.5 | LGPL-3.0-or-later |
+| @img/sharp-libvips-linuxmusl-arm64 | 1.3.5 | LGPL-3.0-or-later |
+| @img/sharp-libvips-linuxmusl-x64 | 1.3.5 | LGPL-3.0-or-later |
+| @img/sharp-linux-arm | 0.35.6 | Apache-2.0 |
+| @img/sharp-linux-arm64 | 0.35.6 | Apache-2.0 |
+| @img/sharp-linux-ppc64 | 0.35.6 | Apache-2.0 |
+| @img/sharp-linux-riscv64 | 0.35.6 | Apache-2.0 |
+| @img/sharp-linux-s390x | 0.35.6 | Apache-2.0 |
+| @img/sharp-linux-x64 | 0.35.6 | Apache-2.0 |
+| @img/sharp-linuxmusl-arm64 | 0.35.6 | Apache-2.0 |
+| @img/sharp-linuxmusl-x64 | 0.35.6 | Apache-2.0 |
+| @img/sharp-webcontainers-wasm32 | 0.35.6 | Apache-2.0 |
+| @img/sharp-win32-arm64 | 0.35.6 | Apache-2.0 AND LGPL-3.0-or-later |
+| @img/sharp-win32-ia32 | 0.35.6 | Apache-2.0 AND LGPL-3.0-or-later |
+| @img/sharp-win32-x64 | 0.35.6 | Apache-2.0 AND LGPL-3.0-or-later |
+| @next/swc-darwin-arm64 | 15.5.29 | MIT |
+| @next/swc-darwin-x64 | 15.5.29 | MIT |
+| @next/swc-linux-arm64-gnu | 15.5.29 | MIT |
+| @next/swc-linux-arm64-musl | 15.5.29 | MIT |
+| @next/swc-linux-x64-gnu | 15.5.29 | MIT |
+| @next/swc-linux-x64-musl | 15.5.29 | MIT |
+| @next/swc-win32-arm64-msvc | 15.5.29 | MIT |
+| @next/swc-win32-x64-msvc | 15.5.29 | MIT |
 
 ## License texts
 
