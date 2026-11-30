@@ -410,7 +410,7 @@ The runtime dependencies of `agentenv-framework` and its `aws`, `gcp`, `sail`, `
 - Source: <https://github.com/thedrow/fastuuid/>
 - [License text 19](#license-text-19)
 
-### filelock 3.29.4
+### filelock 4.3.2
 
 - License: MIT
 - Copyright: Copyright (c) 2025 Bernát Gábor and contributors
@@ -487,7 +487,7 @@ The runtime dependencies of `agentenv-framework` and its `aws`, `gcp`, `sail`, `
 - Source: <https://github.com/googleapis/google-cloud-python/tree/main/packages/googleapis-common-protos>
 - [License text 1](#license-text-1)
 
-### gradio 6.30.0
+### gradio 6.32.0
 
 - License: Apache-2.0
 - Author: Abubakar Abid <gradio-team@huggingface.co>, Ali Abid <gradio-team@huggingface.co>, Ali Abdalla <gradio-team@huggingface.co>, Dawood Khan <gradio-team@huggingface.co>, Ahsen Khaliq <gradio-team@huggingface.co>, Pete Allen <gradio-team@huggingface.co>, Ömer Faruk Özdemir <gradio-team@huggingface.co>, Freddy A Boulton <gradio-team@huggingface.co>, Hannah Blair <gradio-team@huggingface.co>
@@ -926,7 +926,7 @@ The runtime dependencies of `agentenv-framework` and its `aws`, `gcp`, `sail`, `
 - Source: <https://github.com/p1c2u/pathable>
 - [License text 1](#license-text-1)
 
-### pillow 12.3.0
+### pillow 13.0.0
 
 - License: MIT-CMU
 - Copyright: Copyright © 1997-2011 by Secret Labs AB; Copyright © 1995-2011 by Fredrik Lundh and contributors; Copyright © 2010 by Jeffrey 'Alex' Clark and contributors; Copyright (c) 2016, Alliance for Open Media. All rights reserved.; Copyright (c) 2009, 2010, 2013-2016 by the Brotli Authors.; Copyright © 2018-2019, VideoLAN and dav1d authors
@@ -2489,7 +2489,7 @@ tooling* run during the build and are not included in the built UI.
 - Source: <https://github.com/uuidjs/uuid>
 - [License text 5](#license-text-5)
 
-### zod 3.25.76
+### zod 4.6.7
 
 - License: MIT
 - Copyright: Copyright (c) 2025 Colin McDonnell
