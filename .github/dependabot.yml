@@ -5,17 +5,22 @@ updates:
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
+    versioning-strategy: "increase-if-necessary"
+    cooldown:
+      default-days: 5
     groups:
       # A dependency goes to the first group it matches. A ruff release can report findings that the
       # lint step fails on, so it gets a pull request of its own.
       ruff:
         patterns: ["ruff"]
       python-minor-and-patch:
+        applies-to: "version-updates"
         update-types: ["minor", "patch"]
+      python-security:
+        applies-to: "security-updates"
+        patterns: ["*"]
     ignore:
-      # mcp 2 removed mcp.server.fastmcp, which env/gateway imports at module scope, and the dev
-      # extra's fastmcp needs mcp<2, so a major update can't resolve.
-      - dependency-name: "mcp"
+      - dependency-name: "*"
         update-types: ["version-update:semver-major"]
   # ci-requirements.txt: the uv the workflows install.
   - package-ecosystem: "pip"
@@ -23,14 +28,36 @@ updates:
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
+    versioning-strategy: "increase-if-necessary"
+    cooldown:
+      default-days: 5
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+    groups:
+      ci-minor-and-patch:
+        applies-to: "version-updates"
+        update-types: ["minor", "patch"]
+      ci-security:
+        applies-to: "security-updates"
+        patterns: ["*"]
   - package-ecosystem: "npm"
     directory: "/src/agent_env/explorer/ui"
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
+    cooldown:
+      default-days: 5
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
     groups:
       npm-minor-and-patch:
+        applies-to: "version-updates"
         update-types: ["minor", "patch"]
+      npm-security:
+        applies-to: "security-updates"
+        patterns: ["*"]
   # The images the release publishes. Each base is pinned by digest, and a release rebuilds an image only when its
   # sources change, so a bump here is what picks up a base's fixes: the next release builds and publishes the image.
   # Only its fixes: a new digest or patch release of the version it's on. A major or minor version (postgres 16 to 18,
@@ -54,6 +81,8 @@ updates:
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
+    cooldown:
+      default-days: 5
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-major", "version-update:semver-minor"]
@@ -65,3 +94,15 @@ updates:
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
+    cooldown:
+      default-days: 5
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+    groups:
+      actions-minor-and-patch:
+        applies-to: "version-updates"
+        update-types: ["minor", "patch"]
+      actions-security:
+        applies-to: "security-updates"
+        patterns: ["*"]
