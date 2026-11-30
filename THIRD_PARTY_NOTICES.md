@@ -2541,14 +2541,14 @@ Platform-specific native binaries that npm installs for the machine running the 
 | @img/sharp-win32-arm64 | 0.35.6 | Apache-2.0 AND LGPL-3.0-or-later |
 | @img/sharp-win32-ia32 | 0.35.6 | Apache-2.0 AND LGPL-3.0-or-later |
 | @img/sharp-win32-x64 | 0.35.6 | Apache-2.0 AND LGPL-3.0-or-later |
-| @next/swc-darwin-arm64 | 15.5.25 | MIT |
-| @next/swc-darwin-x64 | 15.5.25 | MIT |
-| @next/swc-linux-arm64-gnu | 15.5.25 | MIT |
-| @next/swc-linux-arm64-musl | 15.5.25 | MIT |
-| @next/swc-linux-x64-gnu | 15.5.25 | MIT |
-| @next/swc-linux-x64-musl | 15.5.25 | MIT |
-| @next/swc-win32-arm64-msvc | 15.5.25 | MIT |
-| @next/swc-win32-x64-msvc | 15.5.25 | MIT |
+| @next/swc-darwin-arm64 | 15.5.29 | MIT |
+| @next/swc-darwin-x64 | 15.5.29 | MIT |
+| @next/swc-linux-arm64-gnu | 15.5.29 | MIT |
+| @next/swc-linux-arm64-musl | 15.5.29 | MIT |
+| @next/swc-linux-x64-gnu | 15.5.29 | MIT |
+| @next/swc-linux-x64-musl | 15.5.29 | MIT |
+| @next/swc-win32-arm64-msvc | 15.5.29 | MIT |
+| @next/swc-win32-x64-msvc | 15.5.29 | MIT |
 
 ## License texts
 
