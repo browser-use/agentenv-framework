@@ -2516,31 +2516,31 @@ Platform-specific native binaries that npm installs for the machine running the 
 
 | Package | Version | License |
 | --- | --- | --- |
-| @img/sharp-darwin-arm64 | 0.35.4 | Apache-2.0 |
-| @img/sharp-darwin-x64 | 0.35.4 | Apache-2.0 |
-| @img/sharp-freebsd-wasm32 | 0.35.4 | Apache-2.0 |
-| @img/sharp-libvips-darwin-arm64 | 1.3.3 | LGPL-3.0-or-later |
-| @img/sharp-libvips-darwin-x64 | 1.3.3 | LGPL-3.0-or-later |
-| @img/sharp-libvips-linux-arm | 1.3.3 | LGPL-3.0-or-later |
-| @img/sharp-libvips-linux-arm64 | 1.3.3 | LGPL-3.0-or-later |
-| @img/sharp-libvips-linux-ppc64 | 1.3.3 | LGPL-3.0-or-later |
-| @img/sharp-libvips-linux-riscv64 | 1.3.3 | LGPL-3.0-or-later |
-| @img/sharp-libvips-linux-s390x | 1.3.3 | LGPL-3.0-or-later |
-| @img/sharp-libvips-linux-x64 | 1.3.3 | LGPL-3.0-or-later |
-| @img/sharp-libvips-linuxmusl-arm64 | 1.3.3 | LGPL-3.0-or-later |
-| @img/sharp-libvips-linuxmusl-x64 | 1.3.3 | LGPL-3.0-or-later |
-| @img/sharp-linux-arm | 0.35.4 | Apache-2.0 |
-| @img/sharp-linux-arm64 | 0.35.4 | Apache-2.0 |
-| @img/sharp-linux-ppc64 | 0.35.4 | Apache-2.0 |
-| @img/sharp-linux-riscv64 | 0.35.4 | Apache-2.0 |
-| @img/sharp-linux-s390x | 0.35.4 | Apache-2.0 |
-| @img/sharp-linux-x64 | 0.35.4 | Apache-2.0 |
-| @img/sharp-linuxmusl-arm64 | 0.35.4 | Apache-2.0 |
-| @img/sharp-linuxmusl-x64 | 0.35.4 | Apache-2.0 |
-| @img/sharp-webcontainers-wasm32 | 0.35.4 | Apache-2.0 |
-| @img/sharp-win32-arm64 | 0.35.4 | Apache-2.0 AND LGPL-3.0-or-later |
-| @img/sharp-win32-ia32 | 0.35.4 | Apache-2.0 AND LGPL-3.0-or-later |
-| @img/sharp-win32-x64 | 0.35.4 | Apache-2.0 AND LGPL-3.0-or-later |
+| @img/sharp-darwin-arm64 | 0.35.6 | Apache-2.0 |
+| @img/sharp-darwin-x64 | 0.35.6 | Apache-2.0 |
+| @img/sharp-freebsd-wasm32 | 0.35.6 | Apache-2.0 |
+| @img/sharp-libvips-darwin-arm64 | 1.3.5 | LGPL-3.0-or-later |
+| @img/sharp-libvips-darwin-x64 | 1.3.5 | LGPL-3.0-or-later |
+| @img/sharp-libvips-linux-arm | 1.3.5 | LGPL-3.0-or-later |
+| @img/sharp-libvips-linux-arm64 | 1.3.5 | LGPL-3.0-or-later |
+| @img/sharp-libvips-linux-ppc64 | 1.3.5 | LGPL-3.0-or-later |
+| @img/sharp-libvips-linux-riscv64 | 1.3.5 | LGPL-3.0-or-later |
+| @img/sharp-libvips-linux-s390x | 1.3.5 | LGPL-3.0-or-later |
+| @img/sharp-libvips-linux-x64 | 1.3.5 | LGPL-3.0-or-later |
+| @img/sharp-libvips-linuxmusl-arm64 | 1.3.5 | LGPL-3.0-or-later |
+| @img/sharp-libvips-linuxmusl-x64 | 1.3.5 | LGPL-3.0-or-later |
+| @img/sharp-linux-arm | 0.35.6 | Apache-2.0 |
+| @img/sharp-linux-arm64 | 0.35.6 | Apache-2.0 |
+| @img/sharp-linux-ppc64 | 0.35.6 | Apache-2.0 |
+| @img/sharp-linux-riscv64 | 0.35.6 | Apache-2.0 |
+| @img/sharp-linux-s390x | 0.35.6 | Apache-2.0 |
+| @img/sharp-linux-x64 | 0.35.6 | Apache-2.0 |
+| @img/sharp-linuxmusl-arm64 | 0.35.6 | Apache-2.0 |
+| @img/sharp-linuxmusl-x64 | 0.35.6 | Apache-2.0 |
+| @img/sharp-webcontainers-wasm32 | 0.35.6 | Apache-2.0 |
+| @img/sharp-win32-arm64 | 0.35.6 | Apache-2.0 AND LGPL-3.0-or-later |
+| @img/sharp-win32-ia32 | 0.35.6 | Apache-2.0 AND LGPL-3.0-or-later |
+| @img/sharp-win32-x64 | 0.35.6 | Apache-2.0 AND LGPL-3.0-or-later |
 | @next/swc-darwin-arm64 | 15.5.25 | MIT |
 | @next/swc-darwin-x64 | 15.5.25 | MIT |
 | @next/swc-linux-arm64-gnu | 15.5.25 | MIT |
