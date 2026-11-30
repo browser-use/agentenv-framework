@@ -100,7 +100,7 @@ The runtime dependencies of `agentenv-framework` and its `aws`, `gcp`, `sail`, `
 - License text: not shipped with the package; see its source
 - Platform-specific: not installed on the Linux build target, so its metadata comes from PyPI.
 
-### Authlib 1.8.0
+### Authlib 1.9.10
 
 - License: BSD
 - Copyright: Copyright (c) 2017, Hsiaoming Yang
@@ -165,7 +165,7 @@ The runtime dependencies of `agentenv-framework` and its `aws`, `gcp`, `sail`, `
 - Source: <https://pypi.org/project/boxd/0.2.17/>
 - [License text 72](#license-text-72)
 
-### bracex 3.0.1
+### bracex 3.2.4
 
 - License: MIT
 - Copyright: Copyright (c) 2018 - 2026 Isaac Muse
@@ -200,7 +200,7 @@ The runtime dependencies of `agentenv-framework` and its `aws`, `gcp`, `sail`, `
 - Source: <https://github.com/agronholm/cbor2>
 - [License text 5](#license-text-5)
 
-### certifi 2026.6.17
+### certifi 2026.11.20
 
 - License: MPL-2.0
 - Author: Kenneth Reitz
@@ -340,7 +340,7 @@ The runtime dependencies of `agentenv-framework` and its `aws`, `gcp`, `sail`, `
 - Source: <https://github.com/python-distro/distro>
 - [License text 3](#license-text-3)
 
-### dnspython 2.8.0
+### dnspython 2.9.2
 
 - License: ISC
 - Copyright: Copyright (C) Dnspython Contributors; Copyright (C) 2001-2017 Nominum, Inc.; Copyright (C) Google Inc.
@@ -389,14 +389,14 @@ The runtime dependencies of `agentenv-framework` and its `aws`, `gcp`, `sail`, `
 - Source: <https://github.com/fastapi/fastapi>
 - [License text 5](#license-text-5)
 
-### fastmcp 3.4.8
+### fastmcp 3.4.11
 
 - License: Apache-2.0
 - Author: Jeremiah Lowin
 - Source: <https://github.com/PrefectHQ/fastmcp>
 - [License text 1](#license-text-1)
 
-### fastmcp-slim 3.4.8
+### fastmcp-slim 3.4.11
 
 - License: Apache-2.0
 - Author: Jeremiah Lowin
@@ -682,7 +682,7 @@ The runtime dependencies of `agentenv-framework` and its `aws`, `gcp`, `sail`, `
 - Source: <https://github.com/jmespath/jmespath.py>
 - [License text 4](#license-text-4)
 
-### joserfc 1.7.5
+### joserfc 1.8.0
 
 - License: BSD
 - Copyright: Copyright (c) 2023, Hsiaoming Yang
@@ -724,7 +724,7 @@ The runtime dependencies of `agentenv-framework` and its `aws`, `gcp`, `sail`, `
 - Source: <https://github.com/jaraco/keyring>
 - [License text 4](#license-text-4)
 
-### litellm 1.96.0
+### litellm 1.96.2
 
 - License: MIT
 - Copyright: Copyright (c) 2023 Berri AI
@@ -745,7 +745,7 @@ The runtime dependencies of `agentenv-framework` and its `aws`, `gcp`, `sail`, `
 - Source: <https://github.com/pallets/markupsafe/>
 - [License text 12](#license-text-12)
 
-### mcp 1.28.1
+### mcp 1.30.0
 
 - License: MIT
 - Copyright: Copyright (c) 2024 Anthropic, PBC
@@ -773,7 +773,7 @@ The runtime dependencies of `agentenv-framework` and its `aws`, `gcp`, `sail`, `
 - Source: <https://github.com/more-itertools/more-itertools>
 - [License text 25](#license-text-25)
 
-### multidict 6.7.1
+### multidict 6.9.1
 
 - License: Apache License 2.0
 - Copyright: Copyright 2016 Andrew Svetlov and aio-libs contributors
@@ -822,63 +822,77 @@ The runtime dependencies of `agentenv-framework` and its `aws`, `gcp`, `sail`, `
 - Source: <https://pypi.org/project/openenv/0.10.0/>
 - [License text 90](#license-text-90)
 
-### opentelemetry-api 1.44.0
+### opentelemetry-api 1.45.2
 
 - License: Apache-2.0
 - Author: OpenTelemetry Authors <cncf-opentelemetry-contributors@lists.cncf.io>
 - Source: <https://github.com/open-telemetry/opentelemetry-python>
 - [License text 1](#license-text-1)
 
-### opentelemetry-exporter-otlp-proto-common 1.44.0
+### opentelemetry-exporter-http-transport 0.66b2
 
 - License: Apache-2.0
 - Author: OpenTelemetry Authors <cncf-opentelemetry-contributors@lists.cncf.io>
 - Source: <https://github.com/open-telemetry/opentelemetry-python>
 - [License text 82](#license-text-82)
 
-### opentelemetry-exporter-otlp-proto-http 1.44.0
+### opentelemetry-exporter-otlp-common 0.66b2
 
 - License: Apache-2.0
 - Author: OpenTelemetry Authors <cncf-opentelemetry-contributors@lists.cncf.io>
 - Source: <https://github.com/open-telemetry/opentelemetry-python>
 - [License text 82](#license-text-82)
 
-### opentelemetry-instrumentation 0.65b0
+### opentelemetry-exporter-otlp-proto-common 1.45.2
+
+- License: Apache-2.0
+- Author: OpenTelemetry Authors <cncf-opentelemetry-contributors@lists.cncf.io>
+- Source: <https://github.com/open-telemetry/opentelemetry-python>
+- [License text 82](#license-text-82)
+
+### opentelemetry-exporter-otlp-proto-http 1.45.2
+
+- License: Apache-2.0
+- Author: OpenTelemetry Authors <cncf-opentelemetry-contributors@lists.cncf.io>
+- Source: <https://github.com/open-telemetry/opentelemetry-python>
+- [License text 82](#license-text-82)
+
+### opentelemetry-instrumentation 0.66b2
 
 - License: Apache-2.0
 - Author: OpenTelemetry Authors <cncf-opentelemetry-contributors@lists.cncf.io>
 - Source: <https://github.com/open-telemetry/opentelemetry-python-contrib>
 - [License text 82](#license-text-82)
 
-### opentelemetry-instrumentation-aiohttp-client 0.65b0
+### opentelemetry-instrumentation-aiohttp-client 0.66b2
 
 - License: Apache-2.0
 - Author: OpenTelemetry Authors <cncf-opentelemetry-contributors@lists.cncf.io>
 - Source: <https://github.com/open-telemetry/opentelemetry-python-contrib>
 - [License text 82](#license-text-82)
 
-### opentelemetry-proto 1.44.0
+### opentelemetry-proto 1.45.2
 
 - License: Apache-2.0
 - Author: OpenTelemetry Authors <cncf-opentelemetry-contributors@lists.cncf.io>
 - Source: <https://github.com/open-telemetry/opentelemetry-python>
 - [License text 82](#license-text-82)
 
-### opentelemetry-sdk 1.44.0
+### opentelemetry-sdk 1.45.2
 
 - License: Apache-2.0
 - Author: OpenTelemetry Authors <cncf-opentelemetry-contributors@lists.cncf.io>
 - Source: <https://github.com/open-telemetry/opentelemetry-python>
 - [License text 82](#license-text-82)
 
-### opentelemetry-semantic-conventions 0.65b0
+### opentelemetry-semantic-conventions 0.66b2
 
 - License: Apache-2.0
 - Author: OpenTelemetry Authors <cncf-opentelemetry-contributors@lists.cncf.io>
 - Source: <https://github.com/open-telemetry/opentelemetry-python>
 - [License text 82](#license-text-82)
 
-### opentelemetry-util-http 0.65b0
+### opentelemetry-util-http 0.66b2
 
 - License: Apache-2.0
 - Author: OpenTelemetry Authors <cncf-opentelemetry-contributors@lists.cncf.io>
@@ -974,7 +988,7 @@ The runtime dependencies of `agentenv-framework` and its `aws`, `gcp`, `sail`, `
 - Source: <https://github.com/apache/arrow>
 - [License text 120](#license-text-120), [License text 121](#license-text-121)
 
-### pyasn1 0.6.4
+### pyasn1 0.6.5
 
 - License: BSD-2-Clause
 - Copyright: Copyright (c) 2005-2020, Ilya Etingof <etingof@gmail.com>
@@ -1037,7 +1051,7 @@ The runtime dependencies of `agentenv-framework` and its `aws`, `gcp`, `sail`, `
 - Source: <https://github.com/jpadilla/pyjwt>
 - [License text 36](#license-text-36), [License text 5](#license-text-5)
 
-### pymongo 4.17.0
+### pymongo 4.20.2
 
 - License: Apache-2.0
 - Author: The MongoDB Python Team
@@ -1383,7 +1397,7 @@ The runtime dependencies of `agentenv-framework` and its `aws`, `gcp`, `sail`, `
 - Source: <https://github.com/samuelcolvin/watchfiles>
 - [License text 5](#license-text-5)
 
-### wcmatch 11.0.1
+### wcmatch 11.2
 
 - License: MIT
 - Copyright: Copyright (c) 2018 - 2026 Isaac Muse
