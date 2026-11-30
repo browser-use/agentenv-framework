@@ -1526,14 +1526,14 @@ tooling* run during the build and are not included in the built UI.
 - Source: <https://github.com/lovell/colour>
 - [License text 49](#license-text-49)
 
-### @img/sharp-wasm32 0.35.4
+### @img/sharp-wasm32 0.35.6
 
 - License: Apache-2.0 AND LGPL-3.0-or-later AND MIT
 - Author: Lovell Fuller
 - Source: <https://github.com/lovell/sharp>
 - License text: not shipped with the package; see its source
 
-### @next/env 15.5.25
+### @next/env 15.5.29
 
 - License: MIT
 - Author: Next.js Team <support@vercel.com>
@@ -2287,7 +2287,7 @@ tooling* run during the build and are not included in the built UI.
 - Source: <https://github.com/ai/nanoid>
 - [License text 5](#license-text-5)
 
-### next 15.5.25
+### next 15.5.29
 
 - License: MIT
 - Copyright: Copyright (c) 2025 Vercel, Inc.
@@ -2391,7 +2391,7 @@ tooling* run during the build and are not included in the built UI.
 - Source: <https://github.com/facebook/react>
 - [License text 4](#license-text-4)
 
-### semver 7.8.5
+### semver 7.8.6
 
 - License: ISC
 - Copyright: Copyright (c) Isaac Z. Schlueter and Contributors
@@ -2405,14 +2405,14 @@ tooling* run during the build and are not included in the built UI.
 - Source: <https://github.com/YuzuJS/setImmediate>
 - [License text 25](#license-text-25)
 
-### sharp 0.35.4
+### sharp 0.35.6
 
 - License: Apache-2.0
 - Author: Lovell Fuller <npm@lovell.info>
 - Source: <https://github.com/lovell/sharp>
 - [License text 65](#license-text-65)
 
-### source-map-js 1.2.1
+### source-map-js 1.3.0
 
 - License: BSD-3-Clause
 - Copyright: Copyright (c) 2009-2011, Mozilla Foundation and contributors
