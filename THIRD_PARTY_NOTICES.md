@@ -2489,7 +2489,7 @@ tooling* run during the build and are not included in the built UI.
 - Source: <https://github.com/uuidjs/uuid>
 - [License text 5](#license-text-5)
 
-### zod 3.25.76
+### zod 4.6.7
 
 - License: MIT
 - Copyright: Copyright (c) 2025 Colin McDonnell
